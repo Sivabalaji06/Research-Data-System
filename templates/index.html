@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<table border="1">
+<tr>
+    <th>Company</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Industry</th>
+    <th>Country</th>
+</tr>
+{% for company in companies %}
+<tr>
+    <td>{{ company.company_name }}</td>
+    <td>{{ company.email }}</td>
+    <td>{{ company.phone }}</td>
+    <td>{{ company.industry }}</td>
+    <td>{{ company.country }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

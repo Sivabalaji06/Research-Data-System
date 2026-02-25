@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST">
+    Company Name: <input type="text" name="company_name" required><br><br>
+    Email: <input type="email" name="email" required><br><br>
+    Phone: <input type="text" name="phone" required><br><br>
+    Industry: <input type="text" name="industry"><br><br>
+    Country: <input type="text" name="country"><br><br>
+    <button type="submit">Submit</button>
+</form>
+{% endblock %}
